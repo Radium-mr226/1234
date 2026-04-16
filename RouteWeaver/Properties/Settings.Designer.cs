@@ -33,5 +33,16 @@ namespace RouteWeaver.Properties {
                 return ((string)(this["RouteWeaverConnectionString"]));
             }
         }
+        
+        [global::System.Configuration.ApplicationScopedSettingAttribute()]
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
+        [global::System.Configuration.SpecialSettingAttribute(global::System.Configuration.SpecialSetting.ConnectionString)]
+        [global::System.Configuration.DefaultSettingValueAttribute("Data Source=localhost;Initial Catalog=RouteWeaver;Integrated Security=True;TrustS" +
+            "erverCertificate=True")]
+        public string RouteWeaverConnectionString1 {
+            get {
+                return ((string)(this["RouteWeaverConnectionString1"]));
+            }
+        }
     }
 }

@@ -28,7 +28,9 @@
         /// </summary>
         private void InitializeComponent()
         {
+            this.components = new System.ComponentModel.Container();
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(MainForm));
+            this.routeWeaverDataSet = new RouteWeaver.RouteWeaverDataSet();
             this.guna2Panel1 = new Guna.UI2.WinForms.Guna2Panel();
             this.Filter_PictureBox = new Guna.UI2.WinForms.Guna2PictureBox();
             this.flowLayoutPanel = new System.Windows.Forms.FlowLayoutPanel();
@@ -37,6 +39,7 @@
             this.Place_Label = new System.Windows.Forms.Label();
             this.guna2Separator1 = new Guna.UI2.WinForms.Guna2Separator();
             this.Search_TextBox = new Guna.UI2.WinForms.Guna2TextBox();
+            this.FilterByRateComboBox = new Guna.UI2.WinForms.Guna2ComboBox();
             this.AppName_Label = new System.Windows.Forms.Label();
             this.label2 = new System.Windows.Forms.Label();
             this.Nickname_Label = new System.Windows.Forms.Label();
@@ -51,6 +54,15 @@
             this.Length_Label = new System.Windows.Forms.Label();
             this.AppIcon_PictureBox = new Guna.UI2.WinForms.Guna2PictureBox();
             this.guna2PictureBox1 = new Guna.UI2.WinForms.Guna2PictureBox();
+            this.MainFilterPanel = new Guna.UI2.WinForms.Guna2Panel();
+            this.ClearFilterBtn = new Guna.UI2.WinForms.Guna2Button();
+            this.label4 = new System.Windows.Forms.Label();
+            this.FilterByTypeComboBox = new Guna.UI2.WinForms.Guna2ComboBox();
+            this.attractionTypeBindingSource = new System.Windows.Forms.BindingSource(this.components);
+            this.label3 = new System.Windows.Forms.Label();
+            this.FilterByCountryComboBox = new Guna.UI2.WinForms.Guna2ComboBox();
+            this.countryBindingSource = new System.Windows.Forms.BindingSource(this.components);
+            this.SortByTypeLabel = new System.Windows.Forms.Label();
             this.guna2Panel1.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.Filter_PictureBox)).BeginInit();
             this.tableLayoutPanel1.SuspendLayout();
@@ -59,7 +71,18 @@
             this.guna2CustomGradientPanel1.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.AppIcon_PictureBox)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.guna2PictureBox1)).BeginInit();
+            this.MainFilterPanel.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.attractionTypeBindingSource)).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)(this.countryBindingSource)).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)(this.routeWeaverDataSet)).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)(this.attractionTypeBindingSource)).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)(this.countryBindingSource)).BeginInit();
             this.SuspendLayout();
+            // 
+            // routeWeaverDataSet
+            // 
+            this.routeWeaverDataSet.DataSetName = "RouteWeaverDataSet";
+            this.routeWeaverDataSet.SchemaSerializationMode = System.Data.SchemaSerializationMode.IncludeSchema;
             // 
             // guna2Panel1
             // 
@@ -90,6 +113,7 @@
             this.Filter_PictureBox.TabIndex = 11;
             this.Filter_PictureBox.TabStop = false;
             this.Filter_PictureBox.UseTransparentBackground = true;
+            this.Filter_PictureBox.Click += new System.EventHandler(this.Filter_PictureBox_Click);
             // 
             // flowLayoutPanel
             // 
@@ -178,9 +202,34 @@
             this.Search_TextBox.PlaceholderForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(181)))), ((int)(((byte)(196)))), ((int)(((byte)(243)))));
             this.Search_TextBox.PlaceholderText = "Поиск мест...";
             this.Search_TextBox.SelectedText = "";
-            this.Search_TextBox.Size = new System.Drawing.Size(382, 53);
+            this.Search_TextBox.Size = new System.Drawing.Size(509, 65);
             this.Search_TextBox.TabIndex = 3;
             this.Search_TextBox.TextChanged += new System.EventHandler(this.Search_TextBox_TextChanged);
+            // 
+            // FilterByRateComboBox
+            // 
+            this.FilterByRateComboBox.BackColor = System.Drawing.Color.Transparent;
+            this.FilterByRateComboBox.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(184)))), ((int)(((byte)(199)))), ((int)(((byte)(255)))));
+            this.FilterByRateComboBox.BorderRadius = 10;
+            this.FilterByRateComboBox.BorderThickness = 2;
+            this.FilterByRateComboBox.DrawMode = System.Windows.Forms.DrawMode.OwnerDrawFixed;
+            this.FilterByRateComboBox.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
+            this.FilterByRateComboBox.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(231)))), ((int)(((byte)(242)))), ((int)(((byte)(255)))));
+            this.FilterByRateComboBox.FocusedColor = System.Drawing.Color.FromArgb(((int)(((byte)(94)))), ((int)(((byte)(148)))), ((int)(((byte)(255)))));
+            this.FilterByRateComboBox.FocusedState.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(94)))), ((int)(((byte)(148)))), ((int)(((byte)(255)))));
+            this.FilterByRateComboBox.Font = new System.Drawing.Font("Century Gothic", 15F);
+            this.FilterByRateComboBox.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(68)))), ((int)(((byte)(88)))), ((int)(((byte)(112)))));
+            this.FilterByRateComboBox.ItemHeight = 30;
+            this.FilterByRateComboBox.Items.AddRange(new object[] {
+            "По возрастанию",
+            "По убыванию"});
+            this.FilterByRateComboBox.Location = new System.Drawing.Point(24, 54);
+            this.FilterByRateComboBox.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.FilterByRateComboBox.Name = "FilterByRateComboBox";
+            this.FilterByRateComboBox.Size = new System.Drawing.Size(479, 36);
+            this.FilterByRateComboBox.TabIndex = 21;
+            this.FilterByRateComboBox.ValueMember = "country_id";
+            this.FilterByRateComboBox.SelectedIndexChanged += new System.EventHandler(this.FilterByRateComboBox_SelectedIndexChanged);
             // 
             // AppName_Label
             // 
@@ -257,6 +306,7 @@
             this.tableLayoutPanel2.Controls.Add(this.Location_PictureBox, 0, 1);
             this.tableLayoutPanel2.Dock = System.Windows.Forms.DockStyle.Fill;
             this.tableLayoutPanel2.Location = new System.Drawing.Point(0, 0);
+            this.tableLayoutPanel2.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             this.tableLayoutPanel2.Name = "tableLayoutPanel2";
             this.tableLayoutPanel2.RowCount = 2;
             this.tableLayoutPanel2.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 6.944445F));
@@ -379,12 +429,156 @@
             this.guna2PictureBox1.TabStop = false;
             this.guna2PictureBox1.Click += new System.EventHandler(this.guna2PictureBox1_Click);
             // 
+            // MainFilterPanel
+            // 
+            this.MainFilterPanel.BackColor = System.Drawing.Color.Transparent;
+            this.MainFilterPanel.BorderRadius = 20;
+            this.MainFilterPanel.Controls.Add(this.ClearFilterBtn);
+            this.MainFilterPanel.Controls.Add(this.label4);
+            this.MainFilterPanel.Controls.Add(this.FilterByTypeComboBox);
+            this.MainFilterPanel.Controls.Add(this.label3);
+            this.MainFilterPanel.Controls.Add(this.FilterByCountryComboBox);
+            this.MainFilterPanel.Controls.Add(this.SortByTypeLabel);
+            this.MainFilterPanel.Controls.Add(this.FilterByRateComboBox);
+            this.MainFilterPanel.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(245)))), ((int)(((byte)(246)))), ((int)(((byte)(251)))));
+            this.MainFilterPanel.Location = new System.Drawing.Point(552, 281);
+            this.MainFilterPanel.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.MainFilterPanel.Name = "MainFilterPanel";
+            this.MainFilterPanel.Size = new System.Drawing.Size(533, 378);
+            this.MainFilterPanel.TabIndex = 7;
+            this.MainFilterPanel.Visible = false;
+            // 
+            // ClearFilterBtn
+            // 
+            this.ClearFilterBtn.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(232)))), ((int)(((byte)(239)))), ((int)(((byte)(255)))));
+            this.ClearFilterBtn.BorderRadius = 12;
+            this.ClearFilterBtn.DisabledState.BorderColor = System.Drawing.Color.DarkGray;
+            this.ClearFilterBtn.DisabledState.CustomBorderColor = System.Drawing.Color.DarkGray;
+            this.ClearFilterBtn.DisabledState.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(169)))), ((int)(((byte)(169)))), ((int)(((byte)(169)))));
+            this.ClearFilterBtn.DisabledState.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(141)))), ((int)(((byte)(141)))), ((int)(((byte)(141)))));
+            this.ClearFilterBtn.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(147)))), ((int)(((byte)(166)))), ((int)(((byte)(255)))));
+            this.ClearFilterBtn.Font = new System.Drawing.Font("Microsoft Sans Serif", 14.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
+            this.ClearFilterBtn.ForeColor = System.Drawing.Color.White;
+            this.ClearFilterBtn.Location = new System.Drawing.Point(24, 314);
+            this.ClearFilterBtn.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.ClearFilterBtn.Name = "ClearFilterBtn";
+            this.ClearFilterBtn.Size = new System.Drawing.Size(480, 46);
+            this.ClearFilterBtn.TabIndex = 27;
+            this.ClearFilterBtn.Text = "Сбросить фильтр";
+            this.ClearFilterBtn.Click += new System.EventHandler(this.ClearFilterBtn_Click);
+            // 
+            // label4
+            // 
+            this.label4.AutoSize = true;
+            this.label4.Font = new System.Drawing.Font("Microsoft Sans Serif", 10.8F, System.Drawing.FontStyle.Bold);
+            this.label4.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(87)))), ((int)(((byte)(115)))), ((int)(((byte)(232)))));
+            this.label4.Location = new System.Drawing.Point(20, 215);
+            this.label4.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label4.Name = "label4";
+            this.label4.Size = new System.Drawing.Size(431, 22);
+            this.label4.TabIndex = 26;
+            this.label4.Text = "Сортировка по Типу достопримечательности";
+            // 
+            // FilterByTypeComboBox
+            // 
+            this.FilterByTypeComboBox.BackColor = System.Drawing.Color.Transparent;
+            this.FilterByTypeComboBox.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(184)))), ((int)(((byte)(199)))), ((int)(((byte)(255)))));
+            this.FilterByTypeComboBox.BorderRadius = 10;
+            this.FilterByTypeComboBox.BorderThickness = 2;
+            this.FilterByTypeComboBox.DataSource = this.attractionTypeBindingSource;
+            this.FilterByTypeComboBox.DisplayMember = "type_name";
+            this.FilterByTypeComboBox.DrawMode = System.Windows.Forms.DrawMode.OwnerDrawFixed;
+            this.FilterByTypeComboBox.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
+            this.FilterByTypeComboBox.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(231)))), ((int)(((byte)(242)))), ((int)(((byte)(255)))));
+            this.FilterByTypeComboBox.FocusedColor = System.Drawing.Color.FromArgb(((int)(((byte)(94)))), ((int)(((byte)(148)))), ((int)(((byte)(255)))));
+            this.FilterByTypeComboBox.FocusedState.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(94)))), ((int)(((byte)(148)))), ((int)(((byte)(255)))));
+            this.FilterByTypeComboBox.Font = new System.Drawing.Font("Century Gothic", 15F);
+            this.FilterByTypeComboBox.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(68)))), ((int)(((byte)(88)))), ((int)(((byte)(112)))));
+            this.FilterByTypeComboBox.ItemHeight = 30;
+            this.FilterByTypeComboBox.Location = new System.Drawing.Point(24, 251);
+            this.FilterByTypeComboBox.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.FilterByTypeComboBox.Name = "FilterByTypeComboBox";
+            this.FilterByTypeComboBox.Size = new System.Drawing.Size(479, 36);
+            this.FilterByTypeComboBox.TabIndex = 25;
+            this.FilterByTypeComboBox.ValueMember = "type_id";
+            this.FilterByTypeComboBox.SelectedIndexChanged += new System.EventHandler(this.FilterByTypeComboBox_SelectedIndexChanged);
+            // 
+            // label3
+            // 
+            this.label3.AutoSize = true;
+            this.label3.Font = new System.Drawing.Font("Microsoft Sans Serif", 10.8F, System.Drawing.FontStyle.Bold);
+            this.label3.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(87)))), ((int)(((byte)(115)))), ((int)(((byte)(232)))));
+            this.label3.Location = new System.Drawing.Point(20, 118);
+            this.label3.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label3.Name = "label3";
+            this.label3.Size = new System.Drawing.Size(235, 22);
+            this.label3.TabIndex = 24;
+            this.label3.Text = "Сортировка по Странам";
+            // 
+            // FilterByCountryComboBox
+            // 
+            this.FilterByCountryComboBox.BackColor = System.Drawing.Color.Transparent;
+            this.FilterByCountryComboBox.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(184)))), ((int)(((byte)(199)))), ((int)(((byte)(255)))));
+            this.FilterByCountryComboBox.BorderRadius = 10;
+            this.FilterByCountryComboBox.BorderThickness = 2;
+            this.FilterByCountryComboBox.DataSource = this.countryBindingSource;
+            this.FilterByCountryComboBox.DisplayMember = "country_name";
+            this.FilterByCountryComboBox.DrawMode = System.Windows.Forms.DrawMode.OwnerDrawFixed;
+            this.FilterByCountryComboBox.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
+            this.FilterByCountryComboBox.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(231)))), ((int)(((byte)(242)))), ((int)(((byte)(255)))));
+            this.FilterByCountryComboBox.FocusedColor = System.Drawing.Color.FromArgb(((int)(((byte)(94)))), ((int)(((byte)(148)))), ((int)(((byte)(255)))));
+            this.FilterByCountryComboBox.FocusedState.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(94)))), ((int)(((byte)(148)))), ((int)(((byte)(255)))));
+            this.FilterByCountryComboBox.Font = new System.Drawing.Font("Century Gothic", 15F);
+            this.FilterByCountryComboBox.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(68)))), ((int)(((byte)(88)))), ((int)(((byte)(112)))));
+            this.FilterByCountryComboBox.ItemHeight = 30;
+            this.FilterByCountryComboBox.Location = new System.Drawing.Point(24, 154);
+            this.FilterByCountryComboBox.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.FilterByCountryComboBox.Name = "FilterByCountryComboBox";
+            this.FilterByCountryComboBox.Size = new System.Drawing.Size(479, 36);
+            this.FilterByCountryComboBox.TabIndex = 23;
+            this.FilterByCountryComboBox.ValueMember = "country_id";
+            this.FilterByCountryComboBox.SelectedIndexChanged += new System.EventHandler(this.FilterByCountryComboBox_SelectedIndexChanged);
+            
+            // 
+            // SortByTypeLabel
+            // 
+            this.SortByTypeLabel.AutoSize = true;
+            this.SortByTypeLabel.Font = new System.Drawing.Font("Microsoft Sans Serif", 10.8F, System.Drawing.FontStyle.Bold);
+            this.SortByTypeLabel.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(87)))), ((int)(((byte)(115)))), ((int)(((byte)(232)))));
+            this.SortByTypeLabel.Location = new System.Drawing.Point(20, 18);
+            this.SortByTypeLabel.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.SortByTypeLabel.Name = "SortByTypeLabel";
+            this.SortByTypeLabel.Size = new System.Drawing.Size(258, 22);
+            this.SortByTypeLabel.TabIndex = 22;
+            this.SortByTypeLabel.Text = "Сортировка по Рейтингу ⭐";
+            // 
+            // attractionTypeBindingSource
+            // 
+            this.attractionTypeBindingSource.DataMember = "AttractionType";
+            this.attractionTypeBindingSource.DataSource = this.routeWeaverDataSet;
+            // 
+            // attractionTypeTableAdapter
+            // 
+            this.attractionTypeTableAdapter = new RouteWeaver.RouteWeaverDataSetTableAdapters.AttractionTypeTableAdapter();
+            this.attractionTypeTableAdapter.ClearBeforeFill = true;
+            // 
+            // countryBindingSource
+            // 
+            this.countryBindingSource.DataMember = "Country";
+            this.countryBindingSource.DataSource = this.routeWeaverDataSet;
+            // 
+            // countryTableAdapter
+            // 
+            this.countryTableAdapter = new RouteWeaver.RouteWeaverDataSetTableAdapters.CountryTableAdapter();
+            this.countryTableAdapter.ClearBeforeFill = true;
+            // 
             // MainForm
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(233)))), ((int)(((byte)(237)))), ((int)(((byte)(246)))));
             this.ClientSize = new System.Drawing.Size(1850, 1033);
+            this.Controls.Add(this.MainFilterPanel);
             this.Controls.Add(this.guna2PictureBox1);
             this.Controls.Add(this.tableLayoutPanel1);
             this.Controls.Add(this.guna2Panel1);
@@ -406,6 +600,11 @@
             this.guna2CustomGradientPanel1.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)(this.AppIcon_PictureBox)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.guna2PictureBox1)).EndInit();
+            this.MainFilterPanel.ResumeLayout(false);
+            this.MainFilterPanel.PerformLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.attractionTypeBindingSource)).EndInit();
+            ((System.ComponentModel.ISupportInitialize)(this.routeWeaverDataSet)).EndInit();
+            ((System.ComponentModel.ISupportInitialize)(this.countryBindingSource)).EndInit();
             this.ResumeLayout(false);
 
         }
@@ -434,5 +633,18 @@
         private GMap.NET.WindowsForms.GMapControl gMapControl1;
         private System.Windows.Forms.Label Length_Label;
         private System.Windows.Forms.Label AdminRole_Label;
+        private Guna.UI2.WinForms.Guna2ComboBox FilterByRateComboBox;
+        private Guna.UI2.WinForms.Guna2Panel MainFilterPanel;
+        private System.Windows.Forms.Label SortByTypeLabel;
+        private System.Windows.Forms.Label label4;
+        private Guna.UI2.WinForms.Guna2ComboBox FilterByTypeComboBox;
+        private System.Windows.Forms.Label label3;
+        private Guna.UI2.WinForms.Guna2ComboBox FilterByCountryComboBox;
+        private Guna.UI2.WinForms.Guna2Button ClearFilterBtn;
+        private RouteWeaverDataSet routeWeaverDataSet;
+        private System.Windows.Forms.BindingSource countryBindingSource;
+        private RouteWeaverDataSetTableAdapters.CountryTableAdapter countryTableAdapter;
+        private System.Windows.Forms.BindingSource attractionTypeBindingSource;
+        private RouteWeaverDataSetTableAdapters.AttractionTypeTableAdapter attractionTypeTableAdapter;
     }
 }

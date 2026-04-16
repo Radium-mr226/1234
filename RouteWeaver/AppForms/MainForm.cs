@@ -1,6 +1,7 @@
 ﻿using GMap.NET;
 using GMap.NET.WindowsForms;
 using GMap.NET.WindowsForms.Markers;
+using Guna.UI2.WinForms;
 using RouteWeaver.AppForms;
 using RouteWeaver.Models;
 using RouteWeaver.User_Control;
@@ -20,7 +21,11 @@ namespace RouteWeaver.AppForms
     public partial class MainForm : Form
     {
         private Users _user;
-        private string _selectedCity = null;       
+        private string _selectedCity = null;
+        private bool isVisibleFilter = false;
+        private List<Attraction> _attractions;
+        private List<Attraction> _allAttractions;
+        private bool isAtraction = true;
 
         public MainForm()
         {
@@ -53,7 +58,7 @@ namespace RouteWeaver.AppForms
             flowLayoutPanel.Controls.Clear();
 
             List<Attraction> attractions = Program.context.Attraction.OrderBy(p => p.Cities.Country.country_name).ToList();
-
+            _allAttractions = attractions;
             foreach (var attract in attractions)
             {
                 var control = new PlacesUserControl(attract);
@@ -63,7 +68,7 @@ namespace RouteWeaver.AppForms
             }
 
         }
-      
+
         private void AddToMyRoute(PlacesUserControl original)
         {
             var attraction = original._attraction;
@@ -187,24 +192,34 @@ namespace RouteWeaver.AppForms
         {
             HighlightTab(Place_Label);
             ShowAttarctions();
+            isAtraction = true;
         }
 
         private void Sample_Label_Click(object sender, EventArgs e)
         {
             HighlightTab(Sample_Label);
             ShowSamples();
+            HideFilterPanel();
+            isVisibleFilter = false;
+            isAtraction = false;
         }
 
         private void MainForm_Load(object sender, EventArgs e)
         {
+            // TODO: данная строка кода позволяет загрузить данные в таблицу "routeWeaverDataSet.AttractionType". При необходимости она может быть перемещена или удалена.
+            this.attractionTypeTableAdapter.Fill(this.routeWeaverDataSet.AttractionType);
+            // TODO: данная строка кода позволяет загрузить данные в таблицу "routeWeaverDataSet.Country". При необходимости она может быть перемещена или удалена.
+            this.countryTableAdapter.Fill(this.routeWeaverDataSet.Country);
             HighlightTab(Place_Label);
             ShowAttarctions();
             if (_user != null)
             {
-                Nickname_Label.Text = _user.login;  
+                Nickname_Label.Text = _user.login;
             }
             InitMap();
-
+            FilterByCountryComboBox.SelectedIndex = -1;
+            FilterByRateComboBox.SelectedIndex = -1;
+            FilterByTypeComboBox.SelectedIndex = -1;
         }
         private void InitMap()
         {
@@ -287,7 +302,7 @@ namespace RouteWeaver.AppForms
             {
                 RegistrationForm registration = new RegistrationForm();
                 registration.Owner = this;
-                this.Hide(); 
+                this.Hide();
                 registration.Show();
             }
             else
@@ -424,7 +439,129 @@ namespace RouteWeaver.AppForms
             ShowRouteOnMap(points);
         }
 
+        //отображение панели фильтрации
+        private void Filter_PictureBox_Click(object sender, EventArgs e)
+        {
+            if (!isVisibleFilter)
+            {
+                MainFilterPanel.Visible = true;
+                isVisibleFilter = true;
+            }
+            else
+            {
+                HideFilterPanel();
+            }
 
+
+        }
+
+        //Скрытие панели фильрации
+        private void HideFilterPanel()
+        {
+            FilterByCountryComboBox.Focus();
+            FilterByCountryComboBox.DroppedDown = false;
+            FilterByRateComboBox.Focus();
+            FilterByRateComboBox.DroppedDown = false;
+            FilterByTypeComboBox.Focus();
+            FilterByTypeComboBox.DroppedDown = false;
+            MainFilterPanel.Visible = false;
+            isVisibleFilter = false;
+        }
+
+        // скрытие панли при сбросе фильтра
+        private void ClearFilterBtn_Click(object sender, EventArgs e)
+        {
+            HideFilterPanel();
+            ShowAttarctions();
+        }
+
+        // Вызов сортировки по рейтингу
+        private void FilterByRateComboBox_SelectedIndexChanged(object sender, EventArgs e)
+        {
+            FilterByRate();
+        }
+
+        // сортировка по рейтингу
+        private void FilterByRate()
+        {
+            if (FilterByRateComboBox.SelectedIndex != -1 && isAtraction)
+            {
+                flowLayoutPanel.Controls.Clear();
+                if (FilterByRateComboBox.SelectedIndex == 0)
+                {
+                    _attractions = _attractions.OrderBy(p => p.attraction_rating).ToList();
+                }
+                else
+                {
+                    _attractions = _attractions.OrderByDescending(p => p.attraction_rating).ToList();
+                }
+                foreach (var attract in _attractions)
+                {
+                    var control = new PlacesUserControl(attract);
+                    control.OnPlaceSelected += ShowAttractionOnMap;
+                    control.OnAddToRoute += AddToMyRoute;
+                    flowLayoutPanel.Controls.Add(control);
+                }
+            }
+            //FilterByType();
+            //FilterByCountry();
+        }
+
+        // Вызов сортировки по стране
+        private void FilterByCountryComboBox_SelectedIndexChanged(object sender, EventArgs e)
+        {
+            ApplyAllFilters();
+        }
+
+        
+
+        // Вызов сортировки по типу
+        private void FilterByTypeComboBox_SelectedIndexChanged(object sender, EventArgs e)
+        {
+            ApplyAllFilters();
+        }
+
+        //сортировка по типу
+        private void ApplyAllFilters()
+        {
+            if (isAtraction)
+            {
+                _attractions = _allAttractions.ToList();  // ← Начинаем с исходного списка
+                flowLayoutPanel.Controls.Clear();
+                // Фильтр по рейтингу
+                if (FilterByRateComboBox.SelectedIndex != -1)
+                {
+                    if (FilterByRateComboBox.SelectedIndex == 0)
+                        _attractions = _attractions.OrderBy(p => p.attraction_rating).ToList();
+                    else
+                        _attractions = _attractions.OrderByDescending(p => p.attraction_rating).ToList();
+                }
+
+                // Фильтр по стране
+                if (FilterByCountryComboBox.SelectedIndex != -1 && FilterByCountryComboBox.SelectedValue != null)
+                {
+                    int countryId = (int)FilterByCountryComboBox.SelectedValue;
+                    //_attractions = _attractions.Where(p => p.Cities.country_id == countryId).ToList();
+                }
+
+                // Фильтр по типу
+                if (FilterByTypeComboBox.SelectedIndex != -1 && FilterByTypeComboBox.SelectedValue != null)
+                {
+                    int typeId = (int)FilterByTypeComboBox.SelectedValue;
+                    _attractions = _attractions.Where(p => p.type_id == typeId).ToList();
+                }
+
+                foreach (var attract in _attractions)
+                {
+                    var control = new PlacesUserControl(attract);
+                    control.OnPlaceSelected += ShowAttractionOnMap;
+                    control.OnAddToRoute += AddToMyRoute;
+                    flowLayoutPanel.Controls.Add(control);
+                }
+            }
+        }
 
     }
 }
+
+
