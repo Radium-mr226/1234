@@ -94,10 +94,10 @@
             this.guna2Panel1.Controls.Add(this.guna2Separator1);
             this.guna2Panel1.Controls.Add(this.Search_TextBox);
             this.guna2Panel1.FillColor = System.Drawing.Color.White;
-            this.guna2Panel1.Location = new System.Drawing.Point(0, 148);
-            this.guna2Panel1.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.guna2Panel1.Location = new System.Drawing.Point(0, 120);
+            this.guna2Panel1.Margin = new System.Windows.Forms.Padding(2);
             this.guna2Panel1.Name = "guna2Panel1";
-            this.guna2Panel1.Size = new System.Drawing.Size(544, 1120);
+            this.guna2Panel1.Size = new System.Drawing.Size(408, 910);
             this.guna2Panel1.TabIndex = 0;
             // 
             // Filter_PictureBox
@@ -105,10 +105,10 @@
             this.Filter_PictureBox.BackColor = System.Drawing.Color.Transparent;
             this.Filter_PictureBox.Image = global::RouteWeaver.Properties.Resources.Filter;
             this.Filter_PictureBox.ImageRotate = 0F;
-            this.Filter_PictureBox.Location = new System.Drawing.Point(495, 151);
-            this.Filter_PictureBox.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.Filter_PictureBox.Location = new System.Drawing.Point(371, 123);
+            this.Filter_PictureBox.Margin = new System.Windows.Forms.Padding(2);
             this.Filter_PictureBox.Name = "Filter_PictureBox";
-            this.Filter_PictureBox.Size = new System.Drawing.Size(23, 20);
+            this.Filter_PictureBox.Size = new System.Drawing.Size(17, 16);
             this.Filter_PictureBox.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage;
             this.Filter_PictureBox.TabIndex = 11;
             this.Filter_PictureBox.TabStop = false;
@@ -121,21 +121,22 @@
             this.flowLayoutPanel.AutoScroll = true;
             this.flowLayoutPanel.BackColor = System.Drawing.Color.White;
             this.flowLayoutPanel.Cursor = System.Windows.Forms.Cursors.Default;
-            this.flowLayoutPanel.Location = new System.Drawing.Point(15, 187);
-            this.flowLayoutPanel.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.flowLayoutPanel.Location = new System.Drawing.Point(11, 152);
+            this.flowLayoutPanel.Margin = new System.Windows.Forms.Padding(2);
             this.flowLayoutPanel.Name = "flowLayoutPanel";
-            this.flowLayoutPanel.Size = new System.Drawing.Size(523, 933);
+            this.flowLayoutPanel.Size = new System.Drawing.Size(392, 758);
             this.flowLayoutPanel.TabIndex = 12;
             // 
             // PopularPlaces_Label
             // 
             this.PopularPlaces_Label.AutoSize = true;
             this.PopularPlaces_Label.BackColor = System.Drawing.Color.Transparent;
-            this.PopularPlaces_Label.Font = new System.Drawing.Font("Microsoft Sans Serif", 10.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
+            this.PopularPlaces_Label.Font = new System.Drawing.Font("Comfortaa", 10.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
             this.PopularPlaces_Label.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(87)))), ((int)(((byte)(115)))), ((int)(((byte)(232)))));
-            this.PopularPlaces_Label.Location = new System.Drawing.Point(9, 140);
+            this.PopularPlaces_Label.Location = new System.Drawing.Point(7, 114);
+            this.PopularPlaces_Label.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
             this.PopularPlaces_Label.Name = "PopularPlaces_Label";
-            this.PopularPlaces_Label.Size = new System.Drawing.Size(186, 22);
+            this.PopularPlaces_Label.Size = new System.Drawing.Size(169, 24);
             this.PopularPlaces_Label.TabIndex = 10;
             this.PopularPlaces_Label.Text = "Популярные места";
             // 
@@ -143,11 +144,12 @@
             // 
             this.Sample_Label.AutoSize = true;
             this.Sample_Label.BackColor = System.Drawing.Color.Transparent;
-            this.Sample_Label.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
+            this.Sample_Label.Font = new System.Drawing.Font("Comfortaa", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
             this.Sample_Label.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(181)))), ((int)(((byte)(196)))), ((int)(((byte)(243)))));
-            this.Sample_Label.Location = new System.Drawing.Point(312, 94);
+            this.Sample_Label.Location = new System.Drawing.Point(234, 76);
+            this.Sample_Label.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
             this.Sample_Label.Name = "Sample_Label";
-            this.Sample_Label.Size = new System.Drawing.Size(104, 25);
+            this.Sample_Label.Size = new System.Drawing.Size(96, 26);
             this.Sample_Label.TabIndex = 7;
             this.Sample_Label.Text = "Шаблоны";
             this.Sample_Label.Click += new System.EventHandler(this.Sample_Label_Click);
@@ -156,11 +158,12 @@
             // 
             this.Place_Label.AutoSize = true;
             this.Place_Label.BackColor = System.Drawing.Color.Transparent;
-            this.Place_Label.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
+            this.Place_Label.Font = new System.Drawing.Font("Comfortaa", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
             this.Place_Label.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(181)))), ((int)(((byte)(196)))), ((int)(((byte)(243)))));
-            this.Place_Label.Location = new System.Drawing.Point(93, 95);
+            this.Place_Label.Location = new System.Drawing.Point(70, 77);
+            this.Place_Label.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
             this.Place_Label.Name = "Place_Label";
-            this.Place_Label.Size = new System.Drawing.Size(76, 25);
+            this.Place_Label.Size = new System.Drawing.Size(74, 26);
             this.Place_Label.TabIndex = 6;
             this.Place_Label.Text = "Места";
             this.Place_Label.Click += new System.EventHandler(this.Place_Label_Click);
@@ -169,10 +172,10 @@
             // 
             this.guna2Separator1.BackColor = System.Drawing.Color.Transparent;
             this.guna2Separator1.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(187)))), ((int)(((byte)(201)))), ((int)(((byte)(244)))));
-            this.guna2Separator1.Location = new System.Drawing.Point(1, 127);
-            this.guna2Separator1.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.guna2Separator1.Location = new System.Drawing.Point(1, 103);
+            this.guna2Separator1.Margin = new System.Windows.Forms.Padding(2);
             this.guna2Separator1.Name = "guna2Separator1";
-            this.guna2Separator1.Size = new System.Drawing.Size(543, 10);
+            this.guna2Separator1.Size = new System.Drawing.Size(407, 8);
             this.guna2Separator1.TabIndex = 9;
             // 
             // Search_TextBox
@@ -193,8 +196,8 @@
             this.Search_TextBox.HoverState.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(94)))), ((int)(((byte)(148)))), ((int)(((byte)(255)))));
             this.Search_TextBox.IconLeftOffset = new System.Drawing.Point(8, 0);
             this.Search_TextBox.IconLeftSize = new System.Drawing.Size(25, 25);
-            this.Search_TextBox.Location = new System.Drawing.Point(17, 10);
-            this.Search_TextBox.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
+            this.Search_TextBox.Location = new System.Drawing.Point(13, 8);
+            this.Search_TextBox.Margin = new System.Windows.Forms.Padding(3, 4, 3, 4);
             this.Search_TextBox.Name = "Search_TextBox";
             this.Search_TextBox.PlaceholderForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(181)))), ((int)(((byte)(196)))), ((int)(((byte)(243)))));
             this.Search_TextBox.PlaceholderText = "Поиск мест...";
@@ -232,11 +235,12 @@
             // 
             this.AppName_Label.AutoSize = true;
             this.AppName_Label.BackColor = System.Drawing.Color.Transparent;
-            this.AppName_Label.Font = new System.Drawing.Font("Microsoft Sans Serif", 22F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
+            this.AppName_Label.Font = new System.Drawing.Font("Comfortaa", 22F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
             this.AppName_Label.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(51)))), ((int)(((byte)(75)))), ((int)(((byte)(127)))));
-            this.AppName_Label.Location = new System.Drawing.Point(119, 15);
+            this.AppName_Label.Location = new System.Drawing.Point(89, 12);
+            this.AppName_Label.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
             this.AppName_Label.Name = "AppName_Label";
-            this.AppName_Label.Size = new System.Drawing.Size(269, 42);
+            this.AppName_Label.Size = new System.Drawing.Size(232, 49);
             this.AppName_Label.TabIndex = 4;
             this.AppName_Label.Text = "Route Weaver";
             // 
@@ -244,23 +248,23 @@
             // 
             this.label2.AutoSize = true;
             this.label2.BackColor = System.Drawing.Color.Transparent;
-            this.label2.Font = new System.Drawing.Font("Microsoft Sans Serif", 14F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
+            this.label2.Font = new System.Drawing.Font("Comfortaa", 14F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
             this.label2.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(143)))), ((int)(((byte)(160)))), ((int)(((byte)(211)))));
-            this.label2.Location = new System.Drawing.Point(125, 64);
+            this.label2.Location = new System.Drawing.Point(94, 52);
+            this.label2.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
             this.label2.Name = "label2";
-            this.label2.Size = new System.Drawing.Size(332, 29);
+            this.label2.Size = new System.Drawing.Size(290, 30);
             this.label2.TabIndex = 5;
             this.label2.Text = "Планировщик маршрутов";
             // 
             // Nickname_Label
             // 
             this.Nickname_Label.BackColor = System.Drawing.Color.White;
-            this.Nickname_Label.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
+            this.Nickname_Label.Font = new System.Drawing.Font("Comfortaa", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
             this.Nickname_Label.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(87)))), ((int)(((byte)(115)))), ((int)(((byte)(232)))));
-            this.Nickname_Label.Location = new System.Drawing.Point(2257, 101);
-            this.Nickname_Label.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.Nickname_Label.Location = new System.Drawing.Point(1693, 82);
             this.Nickname_Label.Name = "Nickname_Label";
-            this.Nickname_Label.Size = new System.Drawing.Size(191, 31);
+            this.Nickname_Label.Size = new System.Drawing.Size(143, 25);
             this.Nickname_Label.TabIndex = 2;
             this.Nickname_Label.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
             this.Nickname_Label.Visible = false;
@@ -274,13 +278,12 @@
             this.tableLayoutPanel1.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 28.43273F));
             this.tableLayoutPanel1.Controls.Add(this.guna2Panel3, 1, 1);
             this.tableLayoutPanel1.Controls.Add(this.gMapControl1, 0, 1);
-            this.tableLayoutPanel1.Location = new System.Drawing.Point(544, 154);
-            this.tableLayoutPanel1.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.tableLayoutPanel1.Location = new System.Drawing.Point(408, 125);
             this.tableLayoutPanel1.Name = "tableLayoutPanel1";
             this.tableLayoutPanel1.RowCount = 2;
             this.tableLayoutPanel1.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 1.472254F));
             this.tableLayoutPanel1.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 98.52775F));
-            this.tableLayoutPanel1.Size = new System.Drawing.Size(1923, 1118);
+            this.tableLayoutPanel1.Size = new System.Drawing.Size(1442, 908);
             this.tableLayoutPanel1.TabIndex = 2;
             // 
             // guna2Panel3
@@ -289,17 +292,16 @@
             this.guna2Panel3.BorderRadius = 20;
             this.guna2Panel3.Controls.Add(this.tableLayoutPanel2);
             this.guna2Panel3.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(245)))), ((int)(((byte)(246)))), ((int)(((byte)(251)))));
-            this.guna2Panel3.Location = new System.Drawing.Point(1380, 20);
-            this.guna2Panel3.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.guna2Panel3.Location = new System.Drawing.Point(1035, 16);
             this.guna2Panel3.Name = "guna2Panel3";
-            this.guna2Panel3.Size = new System.Drawing.Size(533, 1094);
+            this.guna2Panel3.Size = new System.Drawing.Size(400, 889);
             this.guna2Panel3.TabIndex = 0;
             // 
             // tableLayoutPanel2
             // 
             this.tableLayoutPanel2.ColumnCount = 1;
             this.tableLayoutPanel2.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 100F));
-            this.tableLayoutPanel2.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Absolute, 27F));
+            this.tableLayoutPanel2.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Absolute, 20F));
             this.tableLayoutPanel2.Controls.Add(this.label1, 0, 0);
             this.tableLayoutPanel2.Controls.Add(this.Location_PictureBox, 0, 1);
             this.tableLayoutPanel2.Dock = System.Windows.Forms.DockStyle.Fill;
@@ -309,7 +311,7 @@
             this.tableLayoutPanel2.RowCount = 2;
             this.tableLayoutPanel2.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 6.944445F));
             this.tableLayoutPanel2.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 93.05556F));
-            this.tableLayoutPanel2.Size = new System.Drawing.Size(533, 1094);
+            this.tableLayoutPanel2.Size = new System.Drawing.Size(400, 889);
             this.tableLayoutPanel2.TabIndex = 1;
             // 
             // label1
@@ -317,11 +319,12 @@
             this.label1.Anchor = System.Windows.Forms.AnchorStyles.Left;
             this.label1.AutoSize = true;
             this.label1.BackColor = System.Drawing.Color.Transparent;
-            this.label1.Font = new System.Drawing.Font("Microsoft Sans Serif", 18F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
+            this.label1.Font = new System.Drawing.Font("Comfortaa", 18F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
             this.label1.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(51)))), ((int)(((byte)(75)))), ((int)(((byte)(127)))));
-            this.label1.Location = new System.Drawing.Point(3, 19);
+            this.label1.Location = new System.Drawing.Point(2, 11);
+            this.label1.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
             this.label1.Name = "label1";
-            this.label1.Size = new System.Drawing.Size(150, 36);
+            this.label1.Size = new System.Drawing.Size(150, 39);
             this.label1.TabIndex = 1;
             this.label1.Text = "Маршрут";
             this.label1.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
@@ -330,10 +333,9 @@
             // 
             this.Location_PictureBox.Anchor = System.Windows.Forms.AnchorStyles.Top;
             this.Location_PictureBox.AutoScroll = true;
-            this.Location_PictureBox.Location = new System.Drawing.Point(21, 79);
-            this.Location_PictureBox.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.Location_PictureBox.Location = new System.Drawing.Point(16, 64);
             this.Location_PictureBox.Name = "Location_PictureBox";
-            this.Location_PictureBox.Size = new System.Drawing.Size(491, 1004);
+            this.Location_PictureBox.Size = new System.Drawing.Size(368, 816);
             this.Location_PictureBox.TabIndex = 2;
             // 
             // gMapControl1
@@ -345,8 +347,7 @@
             this.gMapControl1.GrayScaleMode = false;
             this.gMapControl1.HelperLineOption = GMap.NET.WindowsForms.HelperLineOptions.DontShow;
             this.gMapControl1.LevelsKeepInMemmory = 5;
-            this.gMapControl1.Location = new System.Drawing.Point(19, 20);
-            this.gMapControl1.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.gMapControl1.Location = new System.Drawing.Point(14, 16);
             this.gMapControl1.MarkersEnabled = true;
             this.gMapControl1.MaxZoom = 18;
             this.gMapControl1.MinZoom = 2;
@@ -360,7 +361,7 @@
             this.gMapControl1.ScaleMode = GMap.NET.WindowsForms.ScaleModes.Integer;
             this.gMapControl1.SelectedAreaFillColor = System.Drawing.Color.FromArgb(((int)(((byte)(33)))), ((int)(((byte)(65)))), ((int)(((byte)(105)))), ((int)(((byte)(225)))));
             this.gMapControl1.ShowTileGridLines = false;
-            this.gMapControl1.Size = new System.Drawing.Size(1337, 1094);
+            this.gMapControl1.Size = new System.Drawing.Size(1003, 889);
             this.gMapControl1.TabIndex = 1;
             this.gMapControl1.Zoom = 0D;
             // 
@@ -374,31 +375,28 @@
             this.guna2CustomGradientPanel1.Controls.Add(this.label2);
             this.guna2CustomGradientPanel1.Controls.Add(this.AppIcon_PictureBox);
             this.guna2CustomGradientPanel1.Location = new System.Drawing.Point(0, 0);
-            this.guna2CustomGradientPanel1.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             this.guna2CustomGradientPanel1.Name = "guna2CustomGradientPanel1";
-            this.guna2CustomGradientPanel1.Size = new System.Drawing.Size(2467, 148);
+            this.guna2CustomGradientPanel1.Size = new System.Drawing.Size(1850, 120);
             this.guna2CustomGradientPanel1.TabIndex = 6;
             // 
             // AdminRole_Label
             // 
             this.AdminRole_Label.AutoSize = true;
-            this.AdminRole_Label.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
+            this.AdminRole_Label.Font = new System.Drawing.Font("Comfortaa", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
             this.AdminRole_Label.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(143)))), ((int)(((byte)(160)))), ((int)(((byte)(211)))));
-            this.AdminRole_Label.Location = new System.Drawing.Point(127, 101);
-            this.AdminRole_Label.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.AdminRole_Label.Location = new System.Drawing.Point(95, 82);
             this.AdminRole_Label.Name = "AdminRole_Label";
-            this.AdminRole_Label.Size = new System.Drawing.Size(0, 25);
+            this.AdminRole_Label.Size = new System.Drawing.Size(0, 26);
             this.AdminRole_Label.TabIndex = 7;
             // 
             // Length_Label
             // 
             this.Length_Label.AutoSize = true;
-            this.Length_Label.Font = new System.Drawing.Font("Microsoft Sans Serif", 14.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
+            this.Length_Label.Font = new System.Drawing.Font("Comfortaa", 14.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
             this.Length_Label.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(51)))), ((int)(((byte)(75)))), ((int)(((byte)(127)))));
-            this.Length_Label.Location = new System.Drawing.Point(1060, 53);
-            this.Length_Label.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.Length_Label.Location = new System.Drawing.Point(795, 43);
             this.Length_Label.Name = "Length_Label";
-            this.Length_Label.Size = new System.Drawing.Size(0, 29);
+            this.Length_Label.Size = new System.Drawing.Size(0, 30);
             this.Length_Label.TabIndex = 6;
             // 
             // AppIcon_PictureBox
@@ -407,10 +405,10 @@
             this.AppIcon_PictureBox.FillColor = System.Drawing.Color.Transparent;
             this.AppIcon_PictureBox.Image = global::RouteWeaver.Properties.Resources.TripIcon;
             this.AppIcon_PictureBox.ImageRotate = 0F;
-            this.AppIcon_PictureBox.Location = new System.Drawing.Point(27, 34);
-            this.AppIcon_PictureBox.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.AppIcon_PictureBox.Location = new System.Drawing.Point(20, 28);
+            this.AppIcon_PictureBox.Margin = new System.Windows.Forms.Padding(2);
             this.AppIcon_PictureBox.Name = "AppIcon_PictureBox";
-            this.AppIcon_PictureBox.Size = new System.Drawing.Size(87, 79);
+            this.AppIcon_PictureBox.Size = new System.Drawing.Size(65, 64);
             this.AppIcon_PictureBox.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage;
             this.AppIcon_PictureBox.TabIndex = 0;
             this.AppIcon_PictureBox.TabStop = false;
@@ -423,10 +421,9 @@
             this.guna2PictureBox1.FillColor = System.Drawing.Color.Transparent;
             this.guna2PictureBox1.Image = global::RouteWeaver.Properties.Resources.Avatarka;
             this.guna2PictureBox1.ImageRotate = 0F;
-            this.guna2PictureBox1.Location = new System.Drawing.Point(2312, 27);
-            this.guna2PictureBox1.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.guna2PictureBox1.Location = new System.Drawing.Point(1734, 22);
             this.guna2PictureBox1.Name = "guna2PictureBox1";
-            this.guna2PictureBox1.Size = new System.Drawing.Size(80, 73);
+            this.guna2PictureBox1.Size = new System.Drawing.Size(60, 59);
             this.guna2PictureBox1.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage;
             this.guna2PictureBox1.TabIndex = 1;
             this.guna2PictureBox1.TabStop = false;
@@ -577,17 +574,17 @@
             // 
             // MainForm
             // 
-            this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
+            this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(233)))), ((int)(((byte)(237)))), ((int)(((byte)(246)))));
-            this.ClientSize = new System.Drawing.Size(1924, 1055);
+            this.ClientSize = new System.Drawing.Size(1850, 1033);
             this.Controls.Add(this.MainFilterPanel);
             this.Controls.Add(this.guna2PictureBox1);
             this.Controls.Add(this.tableLayoutPanel1);
             this.Controls.Add(this.guna2Panel1);
             this.Controls.Add(this.guna2CustomGradientPanel1);
             this.Icon = ((System.Drawing.Icon)(resources.GetObject("$this.Icon")));
-            this.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.Margin = new System.Windows.Forms.Padding(2);
             this.Name = "MainForm";
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
             this.Text = "MainForm";

@@ -32,8 +32,6 @@ namespace RouteWeaver.AppForms
             InitializeComponent();
         }
 
-
-
         public void SetCurrentUser(Users user)
         {
             _user = user;
@@ -51,7 +49,7 @@ namespace RouteWeaver.AppForms
                 Nickname_Label.Text = $"@{user.login}";
                 Nickname_Label.Visible = true;
             }
-            else
+            else 
                 Nickname_Label.Visible = false;
         }
 
